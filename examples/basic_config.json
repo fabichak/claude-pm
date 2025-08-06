@@ -1,0 +1,8 @@
+{
+  "project": "MyProject",
+  "pre_text": "",
+  "post_text": "",
+  "phone": "+1234567890",
+  "block": "Claude needs interaction for $project",
+  "finished": "$project prompts completed"
+}

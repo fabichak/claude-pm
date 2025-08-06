@@ -1,0 +1,8 @@
+# Core dependencies for CCPM
+# Python 3.10+ required
+
+# Async support
+anyio==4.3.0
+
+# Claude Code SDK - MUST PIN VERSION
+claude-code-sdk==1.0.0

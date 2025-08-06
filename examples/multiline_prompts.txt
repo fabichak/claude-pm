@@ -1,0 +1,22 @@
+Create a REST API endpoint for user authentication
+Requirements:
+- Use JWT tokens
+- Include rate limiting
+- Add input validation
+- Return appropriate HTTP status codes
+
+Implement database schema for the user authentication system
+Tables needed:
+- users (id, username, email, password_hash, created_at, updated_at)
+- sessions (id, user_id, token, expires_at, created_at)
+- password_resets (id, user_id, token, expires_at, used, created_at)
+Include proper indexes and foreign key constraints
+
+Write integration tests for the authentication API
+Test cases:
+1. Successful login with valid credentials
+2. Failed login with invalid credentials
+3. Token refresh flow
+4. Password reset flow
+5. Rate limiting behavior
+6. Input validation errors

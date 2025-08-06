@@ -1,0 +1,5 @@
+Generate a Python function to calculate factorial
+
+Write unit tests for the factorial function
+
+Add comprehensive docstring to the factorial function

@@ -1,0 +1,21 @@
+# Development dependencies
+-r base.txt
+
+# Code formatting
+black==24.1.0
+
+# Linting
+ruff==0.1.14
+
+# Type checking
+mypy==1.8.0
+types-setuptools
+
+# Security scanning
+pip-audit
+bandit[toml]
+
+# Build tools
+build
+wheel
+twine

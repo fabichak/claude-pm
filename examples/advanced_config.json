@@ -1,0 +1,8 @@
+{
+  "project": "ProductionApp",
+  "pre_text": "Context: Production environment\nObjective: Code generation with best practices\n\n",
+  "post_text": "\n\nRequirements:\n- Include comprehensive error handling\n- Add logging statements\n- Follow security best practices\n- Include unit tests",
+  "phone": "+15551234567",
+  "block": "⚠️ $project requires your attention - Claude needs interaction",
+  "finished": "✅ All $project prompts have been successfully processed"
+}
